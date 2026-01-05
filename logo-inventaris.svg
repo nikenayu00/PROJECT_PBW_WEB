@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 64 64"
+     width="64"
+     height="64">
+
+  <!-- Background -->
+  <rect width="64" height="64" rx="12" fill="#0A2540"/>
+
+  <!-- Inventory boxes -->
+  <rect x="14" y="16" width="14" height="10" rx="2" fill="#7DD3FC"/>
+  <rect x="36" y="16" width="14" height="10" rx="2" fill="#7DD3FC"/>
+  <rect x="14" y="34" width="14" height="10" rx="2" fill="#7DD3FC"/>
+  <rect x="36" y="34" width="14" height="10" rx="2" fill="#7DD3FC"/>
+
+</svg>
